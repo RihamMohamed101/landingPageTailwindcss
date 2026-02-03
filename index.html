@@ -1,0 +1,321 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Furniture Store - Responsive</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <script src="https://unpkg.com/lucide@latest"></script>
+  </head>
+  <body class="text-slate-900 bg-white">
+    <nav
+      class="fixed top-0 left-0 right-0 shadow-md py-4 bg-white/95 backdrop-blur-md z-50"
+    >
+      <div class="container mx-auto px-4">
+        <div class="flex justify-between items-center">
+          <div class="logo">
+            <a
+              href="#"
+              class="text-[#004a77] text-2xl md:text-3xl font-bold uppercase tracking-wider"
+              >Furniture</a
+            >
+          </div>
+
+          <ul class="hidden md:flex space-x-8 items-center font-medium">
+            <li><a href="#" class="hover:text-blue-600 transition">Home</a></li>
+            <li>
+              <a href="#" class="hover:text-blue-600 transition">Services</a>
+            </li>
+            <li>
+              <a href="#" class="hover:text-blue-600 transition">Products</a>
+            </li>
+            <li>
+              <a href="#" class="hover:text-blue-600 transition">Gallery</a>
+            </li>
+          </ul>
+
+          <div class="md:hidden">
+            <button
+              id="menu-btn"
+              class="text-[#004a77] focus:outline-none cursor-pointer p-2"
+            >
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                fill="none"
+                viewBox="0 0 24 24"
+                stroke-width="1.5"
+                stroke="currentColor"
+                class="size-8"
+              >
+                <path
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  d="M3.75 6.75h16.5M3.75 12h16.5m-16.5 5.25h16.5"
+                />
+              </svg>
+            </button>
+          </div>
+        </div>
+
+        <div
+          id="mobile-menu"
+          class=" md:hidden flex flex-col space-y-4 pt-4 pb-2 border-t border-gray-100 mt-4"
+        >
+          <a
+            href="#"
+            class="text-gray-700 hover:text-[#004a77] font-medium transition"
+            >Home</a
+          >
+          <a
+            href="#"
+            class="text-gray-700 hover:text-[#004a77] font-medium transition"
+            >Services</a
+          >
+          <a
+            href="#"
+            class="text-gray-700 hover:text-[#004a77] font-medium transition"
+            >Products</a
+          >
+          <a
+            href="#"
+            class="text-gray-700 hover:text-[#004a77] font-medium transition"
+            >Gallery</a
+          >
+        </div>
+      </div>
+    </nav>
+
+    <section
+      id="hero"
+      class="pt-24 pb-12 md:py-0 bg-[url('./images/bg.png')] min-h-screen bg-cover bg-center flex items-center"
+    >
+      <div class="container mx-auto px-4">
+        <div
+          class="bg-blue-100/90 backdrop-blur-sm w-full md:w-1/2 p-8 md:p-12 rounded-2xl md:ml-auto shadow-2xl"
+        >
+          <p
+            class="font-bold text-blue-600 uppercase tracking-widest text-xs mb-2"
+          >
+            New Arrival
+          </p>
+          <h2
+            class="text-3xl md:text-5xl text-[#004a77] mb-6 font-bold leading-tight"
+          >
+            Discover Our <br />
+            New Collection
+          </h2>
+          <p class="text-slate-700 mb-8 leading-relaxed">
+            Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ut elit
+            tellus, luctus nec ullamcorper mattis.
+          </p>
+          <button
+            class="bg-[#004a77] hover:bg-sky-900 transition-all text-white px-10 py-4 rounded-full font-bold uppercase tracking-wider cursor-pointer w-full sm:w-auto shadow-lg hover:scale-105 duration-300"
+          >
+            BUY Now
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <section class="py-12 bg-blue-100 border-y border-blue-200">
+      <div class="container mx-auto px-4">
+        <div
+          class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8 md:gap-4"
+        >
+          <div class="flex items-center space-x-4 p-4">
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              fill="none"
+              viewBox="0 0 24 24"
+              stroke-width="1.5"
+              stroke="currentColor"
+              class="size-14 text-sky-950 shrink-0"
+            >
+              <path
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                d="M8.25 18.75a1.5 1.5 0 0 1-3 0m3 0a1.5 1.5 0 0 0-3 0m3 0h6m-9 0H3.375a1.125 1.125 0 0 1-1.125-1.125V14.25m17.25 4.5a1.5 1.5 0 0 1-3 0m3 0a1.5 1.5 0 0 0-3 0m3 0h1.125c.621 0 1.129-.504 1.09-1.124a17.902 17.902 0 0 0-3.213-9.193 2.056 2.056 0 0 0-1.58-.86H14.25M16.5 18.75h-2.25m0-11.177v-.958c0-.568-.422-1.048-.987-1.106a48.554 48.554 0 0 0-10.026 0 1.106 1.106 0 0 0-.987 1.106v7.635m12-6.677v6.677m0 4.5v-4.5m0 0h-12"
+              />
+            </svg>
+            <div>
+              <h3 class="font-bold text-gray-800 text-lg">Free Delivery</h3>
+              <p class="text-gray-500 text-sm">Lorem ipsum dolor sit amet.</p>
+            </div>
+          </div>
+
+          <div class="flex items-center space-x-4 p-4">
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              fill="none"
+              viewBox="0 0 24 24"
+              stroke-width="1.5"
+              stroke="currentColor"
+              class="size-14 text-sky-950 shrink-0"
+            >
+              <path
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                d="M12 9v3.75m9-.75a9 9 0 1 1-18 0 9 9 0 0 1 18 0Zm-9 3.75h.008v.008H12v-.008Zm0 0V9m0-3h.008v.008H12V6Z"
+              />
+            </svg>
+            <div>
+              <h3 class="font-bold text-gray-800 text-lg">Support 24/7</h3>
+              <p class="text-gray-500 text-sm">Lorem ipsum dolor sit amet.</p>
+            </div>
+          </div>
+
+          <div class="flex items-center space-x-4 p-4">
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              fill="none"
+              viewBox="0 0 24 24"
+              stroke-width="1.5"
+              stroke="currentColor"
+              class="size-14 text-sky-950 shrink-0"
+            >
+              <path
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                d="M9 12.75 11.25 15 15 9.75M21 12c0 1.268-.63 2.455-1.688 3.194A6.746 6.746 0 0 1 18 16.5c-1.956 0-3.803-.556-5.338-1.554A6.746 6.746 0 0 1 12 10.5c0-1.956.556-3.803 1.554-5.338C14.245 4.63 15.432 4 16.7 4c1.268 0 2.455.63 3.194 1.688S21 7.245 21 8.5v3.5Z"
+              />
+            </svg>
+            <div>
+              <h3 class="font-bold text-gray-800 text-lg">100% Authentic</h3>
+              <p class="text-gray-500 text-sm">Lorem ipsum dolor sit amet.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="py-16 text-center">
+      <div class="container mx-auto px-4">
+        <h2 class="text-3xl font-bold text-[#004a77] mb-2">
+          Inspiration Collection
+        </h2>
+        <p class="mb-12 text-gray-500">
+          Discover designs that fit your personality.
+        </p>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-8">
+          <div class="group overflow-hidden rounded-xl shadow-lg">
+            <img
+              src="./images/p1.png"
+              class="w-full h-full object-cover transition duration-500 group-hover:scale-110 rounded-tl-[70px]"
+              alt=""
+            />
+          </div>
+          <div class="group overflow-hidden rounded-xl shadow-lg">
+            <img
+              src="./images/p2.png"
+              class="w-full h-full object-cover transition duration-500 group-hover:scale-110"
+              alt=""
+            />
+          </div>
+          <div class="group overflow-hidden rounded-xl shadow-lg">
+            <img
+              src="./images/p3.png"
+              class="w-full h-full object-cover transition duration-500 group-hover:scale-110"
+              alt=""
+            />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="py-16 bg-blue-100 text-center">
+      <div class="container mx-auto px-4">
+        <h2 class="text-3xl font-bold mb-4">Join Our Mailing List</h2>
+        <p class="text-gray-500 max-w-sm mx-auto mb-8">
+          Sign up to receive inspiration, product updates, and special offers.
+        </p>
+
+        <div
+          class="max-w-md mx-auto flex flex-col sm:flex-row border-2 border-[#004a77] rounded-xl overflow-hidden bg-white shadow-inner"
+        >
+          <input
+            type="email"
+            placeholder="Enter your email"
+            class="flex-1 p-4 outline-none text-gray-700"
+          />
+          <button
+            class="bg-[#004a77] text-white px-8 py-4 font-bold hover:bg-sky-900 transition-colors"
+          >
+            Submit
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <footer class="py-12 bg-[#004a77] text-white">
+      <div class="container mx-auto px-4">
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12">
+          <div class="lg:col-span-1">
+            <h3 class="text-2xl font-bold mb-6">Furniture</h3>
+            <p class="text-blue-100/70 mb-6 leading-relaxed">
+              Helping you create a home that feels like you. Quality, style, and
+              comfort delivered.
+            </p>
+            <h4 class="font-bold mb-4">Follow Us</h4>
+            <div class="flex space-x-3">
+              <div
+                class="w-10 h-10 bg-white/10 rounded-full flex items-center justify-center hover:bg-white/20 cursor-pointer transition"
+              >
+                <i data-lucide="facebook" class="size-5"></i>
+              </div>
+              <div
+                class="w-10 h-10 bg-white/10 rounded-full flex items-center justify-center hover:bg-white/20 cursor-pointer transition"
+              >
+                <i data-lucide="instagram" class="size-5"></i>
+              </div>
+            </div>
+          </div>
+
+          <div class="lg:col-span-3">
+            <h3 class="text-xl font-bold mb-6">Instagram Shop</h3>
+            <div class="grid grid-cols-2 sm:grid-cols-4 gap-3">
+              <img
+                src="./images/p1.png"
+                class="w-full aspect-square object-cover rounded-lg border border-white/10"
+                alt=""
+              />
+              <img
+                src="./images/p2.png"
+                class="w-full aspect-square object-cover rounded-lg border border-white/10"
+                alt=""
+              />
+              <img
+                src="./images/p1.png"
+                class="w-full aspect-square object-cover rounded-lg border border-white/10"
+                alt=""
+              />
+              <img
+                src="./images/p2.png"
+                class="w-full aspect-square object-cover rounded-lg border border-white/10"
+                alt=""
+              />
+            </div>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <script>
+      const menuBtn = document.getElementById("menu-btn");
+      const mobileMenu = document.getElementById("mobile-menu");
+
+      menuBtn.addEventListener("click", () => {
+        mobileMenu.classList.toggle("hidden");
+      });
+
+      const navLinks = mobileMenu.querySelectorAll("a");
+      navLinks.forEach((link) => {
+        link.addEventListener("click", () => {
+          mobileMenu.classList.add("hidden");
+        });
+      });
+
+      lucide.createIcons();
+    </script>
+  </body>
+</html>
